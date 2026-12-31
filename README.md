@@ -14,7 +14,7 @@ LiveContainer 的模块系统不读 MobileSubstrate 的过滤 plist，按文件�
 2. LiveContainer → 模块页 → 新建文件夹 `SkipAds` → 点进去 → 导入 `SkipAds.dylib`。
 3. 每个想开的 App：App 设置 → 模块文件夹 → 勾上 `SkipAds` → 重启这个 App。
 4. 没勾的 App 不注入。想全开就每个 App 都勾一次；想关掉某个 App 就取消它的勾（或把 dylib 改名加 `.disabled` 后缀是全局关，不建议）。
-
+11111
 注意：dylib 直接放在模块根目录会注入所有 App、且无法按 App 关；所以必须放在 `SkipAds` 文件夹里、按 App 勾选。
 
 导入后 LiveContainer 会在启动客 App 前自动签名，dylib 本身不用提前签名。
